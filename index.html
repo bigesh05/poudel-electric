@@ -13,10 +13,15 @@
       property="og:description"
       content="Litmus-focused cable supplier and multi-brand electrical goods dealer for homes, industries, and projects in Itahari."
     />
-    <meta
-      property="og:image"
-      content="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1200&q=80"
-    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Poudel Electric" />
+    <meta property="og:url" content="https://poudelelectric.com.np/" />
+    <meta property="og:image" content="https://poudelelectric.com.np/assets/share-card.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Poudel Electric, electrical goods supplier in Itahari, Sunsari, Nepal" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://poudelelectric.com.np/" />
     <link rel="preconnect" href="https://images.unsplash.com" />
     <link rel="preconnect" href="https://unpkg.com" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
@@ -24,16 +29,55 @@
     <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
     <script src="script.js" defer></script>
     <!-- Vercel Web Analytics -->
-    <script async defer src="https://static.vercel-insights.com/v1/script.js"></script>
-    <!-- If your project requires an explicit analytics init, add your Vercel project ID below. -->
-    <!--
     <script>
-      window.vcAnalytics = window.vcAnalytics || function() {
-        (window.vcAnalytics.q = window.vcAnalytics.q || []).push(arguments);
-      };
-      vcAnalytics('init', { projectId: 'YOUR_PROJECT_ID' });
+      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
     </script>
-    -->
+    <script defer src="/_vercel/insights/script.js"></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "HardwareStore",
+        "@id": "https://poudelelectric.com.np/#business",
+        "name": "Poudel Electric",
+        "description": "Electrical goods supplier in Itahari, Sunsari, Nepal: household and power cables, switchgear, panel board supplies, switches and electrical accessories.",
+        "url": "https://poudelelectric.com.np/",
+        "image": "https://poudelelectric.com.np/assets/share-card.png",
+        "telephone": "+977-25-583062",
+        "email": "poudelelectric05@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Near Itahari Municipality, Eastern Highway, Itahari-06",
+          "addressLocality": "Itahari",
+          "addressRegion": "Sunsari",
+          "addressCountry": "NP"
+        },
+        "hasMap": "https://share.google/HDncmyIOjL62ak1gQ",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Sunday",
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "09:00",
+            "closes": "18:00"
+          }
+        ],
+        "founder": {
+          "@type": "Person",
+          "name": "Bishnu Pd. Sharma Poudel"
+        },
+        "employee": {
+          "@type": "Person",
+          "name": "Bigesh Poudel",
+          "jobTitle": "Managing Director"
+        }
+      }
+    </script>
   </head>
   <body>
     <header class="site-header" data-header>
@@ -61,8 +105,10 @@
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-bg" aria-hidden="true"></div>
         <div class="hero-inner">
-          <p class="eyebrow">Trusted electrical goods supplier in Itahari</p>
-          <h1 id="hero-title">Poudel Electric</h1>
+          <h1 id="hero-title">
+            Poudel Electric
+            <span class="hero-subtitle">Electrical goods supplier in Itahari</span>
+          </h1>
           <p class="hero-lede">
             Lighting Itahari for 30 years with reliable cables, switchgear, panel board supplies,
             and complete electrical essentials for homes, industries, and projects.
@@ -116,11 +162,11 @@
           </p>
           <p>
             His contribution to the electrical sector also includes serving as
-            <strong>President of the Federation of Electrical Association of Nepal (Itahari, 2016</strong>.
+            <strong>President of the Federation of Electrical Association of Nepal (Itahari, 2016)</strong>.
           </p>
           <p>
-            Today, <strong>Bigesh Poudel</strong> manages the business with the same practical
-            approach: dependable goods, clear guidance, and supply support for electricians,
+            Today, Managing Director <strong>Bigesh Poudel</strong> runs the business with the same
+            practical approach: dependable goods, clear guidance, and supply support for electricians,
             builders, households, and industrial buyers.
           </p>
         </div>
@@ -137,7 +183,7 @@
               <strong>Bishnu Pd. Sharma Poudel</strong>
               <span>Founder & Proprietor</span>
             </div>
-            <em>President, Federation of Electrical Association of Nepal (Itahari, 2016) </em>
+            <em>President, Federation of Electrical Association of Nepal (Itahari, 2016)</em>
           </div>
         </div>
       </section>
@@ -153,7 +199,7 @@
           <p class="eyebrow">Primary cable focus</p>
           <h2>Litmus household cables and power cables remain our main focus.</h2>
           <p>
-            Litmus is known as Nepal's No. 1 high-standard cable industry, trusted for dependable
+            Litmus is a well-known name in cables in Nepal, trusted for dependable
             electrical goods and reliable cable quality. At Poudel Electric, our strongest focus is
             Litmus household cables and power cables for house wiring, commercial needs, and
             industrial electrical projects. We also deal in trusted electrical brands including
@@ -272,6 +318,10 @@
             <div>
               <dt>Address</dt>
               <dd>Near Itahari Municipality, Eastern Highway, Itahari-06, Sunsari, Nepal</dd>
+            </div>
+            <div>
+              <dt>Opening hours</dt>
+              <dd>Sunday to Friday, 9 AM to 6 PM. Closed on Saturday.</dd>
             </div>
             <div>
               <dt>Telephone</dt>
